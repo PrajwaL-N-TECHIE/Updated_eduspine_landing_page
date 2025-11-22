@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certificate Verification - EduSpine</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Logo Styles */
+        .logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            transition: all 0.4s ease;
+        }
+
+        /* Logo Image */
+        .logo-img {
+            height: 75px; /* 75px as requested */
+            width: auto;
+            transition: all 0.4s ease;
+        }
+
+        /* Scrolled state - smaller logo */
+        header.scrolled .logo-img {
+            height: 60px; /* Slightly smaller when scrolled */
+        }
+
+        /* Logo hover effects */
+        .logo:hover .logo-img {
+            transform: scale(1.05);
+        }
+
+        /* Remove the old graduation cap icon and text */
+        .logo i {
+            display: none;
+        }
+
+        /* Ensure no extra text appears */
+        .logo::after {
+            content: none;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <a href="index.html" class="logo">
+                <img src="images/eduspine_logo.png" alt="EduSpine - Revolutionizing Education" class="logo-img">
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="blog-partnership.html">Blog & Partnership</a></li>
+                <li><a href="contact-community.html">Contact & Community</a></li>
+                <li><a href="certificate-verification.html">Certificate Verification</a></li>
+            </ul>
+            
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <section class="certificate-verification-page page-container">
+        <div class="container">
+            <div class="section-title">
+                <h2>Verify Your Certificate</h2>
+                <p>Enter your certificate code to verify your credentials and access your certificate details</p>
+            </div>
+            
+            <div class="verification-container">
+                <div class="verification-form">
+                    <div class="form-group">
+                        <label for="certificate-code">Certificate Code</label>
+                        <input type="text" id="certificate-code" class="form-control" placeholder="Enter your certificate code (e.g., ESP20230001)">
+                    </div>
+                    <button id="verify-btn" class="btn btn-accent" style="width: 100%;">Verify Certificate</button>
+                </div>
+                
+                <div id="verification-result" class="verification-result">
+                    <div class="result-header">
+                        <div class="result-icon">
+                            <i class="fas fa-check"></i>
+                        </div>
+                        <div>
+                            <h3>Certificate Verified Successfully</h3>
+                            <p>This certificate has been verified and issued by EduSpine</p>
+                        </div>
+                    </div>
+                    
+                    <div class="result-details">
+                        <div class="detail-item">
+                            <div class="detail-label">Student Name:</div>
+                            <div id="student-name">-</div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-label">Certificate Code:</div>
+                            <div id="cert-code">-</div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-label">Program Completed:</div>
+                            <div id="program">-</div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-label">Completion Date:</div>
+                            <div id="completion-date">-</div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-label">Department:</div>
+                            <div id="department">-</div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-label">College/Institution:</div>
+                            <div id="college">-</div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-label">Grade/Score:</div>
+                            <div id="grade">-</div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-label">Certificate Status:</div>
+                            <div id="status">-</div>
+                        </div>
+                    </div>
+                    
+                    <div style="margin-top: 20px; text-align: center;">
+                        <button id="download-btn" class="btn" style="display: none;">
+                            <i class="fas fa-download"></i> Download Certificate
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="verification-info">
+                <h3>About Certificate Verification</h3>
+                <p>Our certificate verification system ensures the authenticity of EduSpine certifications. Each certificate issued by EduSpine contains a unique verification code that can be used to validate the certificate details through this portal.</p>
+                
+                <div class="info-grid">
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h4>Secure Verification</h4>
+                        <p>Our system uses advanced encryption to ensure the security and authenticity of all verified certificates.</p>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h4>Instant Results</h4>
+                        <p>Get immediate verification results with detailed certificate information displayed in real-time.</p>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-download"></i>
+                        </div>
+                        <h4>Digital Download</h4>
+                        <p>Download verified certificates in PDF format for your records or to share with employers and institutions.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>EduSpine</h3>
+                    <p>Revolutionizing education with intelligent learning pathways that adapt to each student's unique needs and goals.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="blog-partnership.html">Blog & Partnership</a></li>
+                        <li><a href="contact-community.html">Contact & Community</a></li>
+                        <li><a href="certificate-verification.html">Certificate Verification</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Our Programs</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">K-12 Learning</a></li>
+                        <li><a href="#">University Programs</a></li>
+                        <li><a href="#">Corporate Training</a></li>
+                        <li><a href="#">Professional Certificates</a></li>
+                        <li><a href="#">Teacher Resources</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-envelope"></i> info@eduspine.com</p>
+                        <p><i class="fas fa-phone"></i> +1 (555) 123-EDU</p>
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Innovation Drive, Tech City</p>
+                        <p><i class="fas fa-clock"></i> Mon-Fri: 9AM-6PM</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 EduSpine. All rights reserved. | <a href="#" style="color: #94A3B8;"></a> | <a href="#" style="color: #94A3B8;"></a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

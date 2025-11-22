@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduSpine - Revolutionizing Education</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Logo Styles */
+        .logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            transition: all 0.4s ease;
+        }
+
+        /* Logo Image */
+        .logo-img {
+            height: 75px; /* 75px as requested */
+            width: auto;
+            transition: all 0.4s ease;
+        }
+
+        /* Scrolled state - smaller logo */
+        header.scrolled .logo-img {
+            height: 60px; /* Slightly smaller when scrolled */
+        }
+
+        /* Logo hover effects */
+        .logo:hover .logo-img {
+            transform: scale(1.05);
+        }
+
+        /* Remove the old graduation cap icon and text */
+        .logo i {
+            display: none;
+        }
+
+        /* Ensure no extra text appears */
+        .logo::after {
+            content: none;
+        }
+
+        /* Stats Section - White Colors */
+        .stats {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: white;
+            padding: 80px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .stats:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="%23ffffff" fill-opacity="0.05" d="M0,96L48,112C96,128,192,160,288,186.7C384,213,480,235,576,213.3C672,192,768,128,864,128C960,128,1056,192,1152,192C1248,192,1344,128,1392,96L1440,64L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path></svg>');
+            background-size: cover;
+            animation: wave 15s linear infinite;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 20px;
+            transition: transform 0.3s ease;
+        }
+
+        .stat-item:hover {
+            transform: translateY(-10px);
+        }
+
+        .stat-number {
+            font-size: 3.5rem;
+            font-weight: 800;
+            color: white !important;
+            margin-bottom: 15px;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+            display: block;
+        }
+
+        .stat-label {
+            color: white !important;
+            font-size: 1.2rem;
+            font-weight: 600;
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+            opacity: 0.9;
+        }
+
+        @keyframes wave {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* Team Section - Full Width Image */
+        .team-preview .team-grid {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .team-preview .team-member {
+            width: 100%;
+            max-width: none;
+        }
+
+        .team-preview .member-img {
+            height: 400px;
+            background: linear-gradient(135deg, var(--secondary) 0%, var(--primary-light) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 6rem;
+            border-radius: 15px;
+            margin: 0;
+            width: 100%;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .team-preview .member-img:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" fill="%23ffffff" fill-opacity="0.1"><path d="M0,200 Q300,100 600,200 T1200,200 L1200,400 L0,400 Z"/></svg>');
+            background-size: cover;
+        }
+
+        .team-preview .member-info {
+            text-align: center;
+            padding: 30px 20px;
+            background: white;
+            border-radius: 0 0 15px 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            margin-top: -5px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .team-preview .member-info h3 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+            color: var(--primary-dark);
+        }
+
+        .team-preview .member-role {
+            font-size: 1.2rem;
+            color: var(--primary);
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .team-preview .member-desc {
+            color: var(--text-dark);
+            line-height: 1.6;
+            font-size: 1.1rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <header>
+        <div class="navbar">
+            <a href="index.html" class="logo">
+                <img src="images/eduspine_logo.png" alt="EduSpine - Revolutionizing Education" class="logo-img">
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="blog-partnership.html">Blog & Partnership</a></li>
+                <li><a href="contact-community.html">Contact & Community</a></li>
+                <li><a href="certificate-verification.html">Certificate Verification</a></li>
+            </ul>
+            
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Revolutionizing Education with Intelligent Learning Pathways</h1>
+                <p>EduSpine provides personalized, adaptive learning platforms that empower students and educators to achieve more. Smarter learning, measurable outcomes.</p>
+                <div class="hero-btns">
+                    <a href="contact-community.html" class="btn">Start Your Learning Journey</a>
+                    <a href="blog-partnership.html" class="btn btn-secondary">Partner With Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Portfolio</h2>
+                <p>Explore our innovative educational solutions and success stories</p>
+            </div>
+            
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <div class="portfolio-img">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Adaptive K-12 Learning Suite</h3>
+                        <p>Personalized learning platform for elementary and secondary education with real-time analytics for educators.</p>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item">
+                    <div class="portfolio-img">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Corporate Upskilling Platform</h3>
+                        <p>Customized training solutions for enterprises with skill gap analysis and progress tracking.</p>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item">
+                    <div class="portfolio-img">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>University Partnership Program</h3>
+                        <p>Collaboration with leading universities to integrate adaptive learning into higher education curricula.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team-preview">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Team</h2>
+                <p>Meet the passionate educators and innovators behind EduSpine</p>
+            </div>
+            
+            <div class="team-grid">
+                <!-- Full Width Team Group -->
+                <div class="team-member">
+                    <div class="member-img">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="member-info">
+                        <h3>Our Dedicated Team</h3>
+                        <div class="member-role">12+ Passionate Professionals</div>
+                        <p class="member-desc">A diverse team of educators, developers, designers, and innovators working together to transform education through cutting-edge technology and personalized learning solutions.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <a href="about.html" class="btn">Meet Our Full Team</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>What Our Community Says</h2>
+                <p>Hear from students, educators, and institutions</p>
+            </div>
+            
+            <div class="testimonials-container">
+                <div class="testimonial">
+                    <div class="testimonial-text">
+                        EduSpine helped me grasp complex concepts at my own pace. I went from struggling to top of my class! The personalized learning path made all the difference.
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-img">
+                            <i class="fas fa-user-graduate"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Emily Parker</h4>
+                            <div class="author-role">Student, Grade 11</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial">
+                    <div class="testimonial-text">
+                        The analytics dashboard is a game-changer. I can now provide targeted support exactly where it's needed, saving time and improving student outcomes significantly.
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-img">
+                            <i class="fas fa-chalkboard-teacher"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>James Wilson</h4>
+                            <div class="author-role">Mathematics Teacher</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">50K+</div>
+                    <div class="stat-label">Students Empowered</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">95%</div>
+                    <div class="stat-label">Success Rate</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">120+</div>
+                    <div class="stat-label">Institutions</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">15+</div>
+                    <div class="stat-label">Countries</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>EduSpine</h3>
+                    <p>Revolutionizing education with intelligent learning pathways that adapt to each student's unique needs and goals.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="blog-partnership.html">Blog & Partnership</a></li>
+                        <li><a href="contact-community.html">Contact & Community</a></li>
+                        <li><a href="certificate-verification.html">Certificate Verification</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-envelope"></i> info@eduspine.com</p>
+                        <p><i class="fas fa-phone"></i> +1 (555) 123-EDU</p>
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Innovation Drive, Tech City</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 EduSpine. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

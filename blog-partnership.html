@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog & Partnership - EduSpine</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Logo Styles */
+        .logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            transition: all 0.4s ease;
+        }
+
+        /* Logo Image */
+        .logo-img {
+            height: 75px; /* 75px as requested */
+            width: auto;
+            transition: all 0.4s ease;
+        }
+
+        /* Scrolled state - smaller logo */
+        header.scrolled .logo-img {
+            height: 60px; /* Slightly smaller when scrolled */
+        }
+
+        /* Logo hover effects */
+        .logo:hover .logo-img {
+            transform: scale(1.05);
+        }
+
+        /* Remove the old graduation cap icon and text */
+        .logo i {
+            display: none;
+        }
+
+        /* Ensure no extra text appears */
+        .logo::after {
+            content: none;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <a href="index.html" class="logo">
+                <img src="images/eduspine_logo.png" alt="EduSpine - Revolutionizing Education" class="logo-img">
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="blog-partnership.html">Blog & Partnership</a></li>
+                <li><a href="contact-community.html">Contact & Community</a></li>
+                <li><a href="certificate-verification.html">Certificate Verification</a></li>
+            </ul>
+            
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <section class="blog-partnership-page page-container">
+        <div class="container">
+            <!-- Blog Section -->
+            <div class="blog-section">
+                <div class="section-title">
+                    <h2>Our Blog</h2>
+                    <p>Stay updated with the latest insights, trends, and news in educational technology</p>
+                </div>
+                
+                <div class="blog-grid">
+                    <div class="blog-card">
+                        <div class="blog-img">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span class="blog-date"><i class="far fa-calendar"></i> June 15, 2023</span>
+                                <span class="blog-category">EdTech Trends</span>
+                            </div>
+                            <h3>The Top 5 Trends in Adaptive Learning for 2024</h3>
+                            <p>Explore how artificial intelligence, personalized pathways, and immersive technologies are shaping the future of education.</p>
+                            <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="blog-card">
+                        <div class="blog-img">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span class="blog-date"><i class="far fa-calendar"></i> May 28, 2023</span>
+                                <span class="blog-category">Case Study</span>
+                            </div>
+                            <h3>How Riverdale School District Improved Test Scores by 27%</h3>
+                            <p>A deep dive into the implementation of adaptive learning technology and its measurable impact on student outcomes.</p>
+                            <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="blog-card">
+                        <div class="blog-img">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span class="blog-date"><i class="far fa-calendar"></i> April 12, 2023</span>
+                                <span class="blog-category">Teacher Resources</span>
+                            </div>
+                            <h3>Empowering Educators: Tools for Personalized Instruction</h3>
+                            <p>Discover how our platform provides teachers with actionable insights to support each student's unique learning journey.</p>
+                            <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="blog-card">
+                        <div class="blog-img">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span class="blog-date"><i class="far fa-calendar"></i> March 25, 2023</span>
+                                <span class="blog-category">Student Success</span>
+                            </div>
+                            <h3>Student-Centered Learning: The Future of Education</h3>
+                            <p>How personalized learning pathways are transforming student engagement and achievement across different learning styles.</p>
+                            <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Partnership Section -->
+            <div class="partnership-section">
+                <div class="section-title">
+                    <h2>Partnership Opportunities</h2>
+                    <p>Join forces with EduSpine to transform education and create impactful learning experiences together</p>
+                </div>
+                
+                <div class="partnership-content">
+                    <div class="partnership-intro">
+                        <p>We partner with schools, universities, corporations, and content creators to expand the reach of adaptive learning technology. Whether you're looking to integrate our platform, co-create content, or explore new markets, we'd love to discuss how we can work together.</p>
+                    </div>
+                    
+                    <div class="partnership-benefits">
+                        <h3>Benefits of Partnering with EduSpine</h3>
+                        <div class="benefits-grid">
+                            <div class="benefit-card">
+                                <div class="benefit-icon">
+                                    <i class="fas fa-rocket"></i>
+                                </div>
+                                <h4>Access to Cutting-Edge Technology</h4>
+                                <p>Leverage our adaptive learning platform and AI-powered tools</p>
+                            </div>
+                            
+                            <div class="benefit-card">
+                                <div class="benefit-icon">
+                                    <i class="fas fa-handshake"></i>
+                                </div>
+                                <h4>Co-Branding Opportunities</h4>
+                                <p>Expand your reach with joint marketing and branding initiatives</p>
+                            </div>
+                            
+                            <div class="benefit-card">
+                                <div class="benefit-icon">
+                                    <i class="fas fa-chart-line"></i>
+                                </div>
+                                <h4>Revenue Sharing</h4>
+                                <p>Benefit from our proven business models and revenue streams</p>
+                            </div>
+                            
+                            <div class="benefit-card">
+                                <div class="benefit-icon">
+                                    <i class="fas fa-headset"></i>
+                                </div>
+                                <h4>Dedicated Support</h4>
+                                <p>Receive personalized support from our partnership team</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="partnership-cta">
+                        <h3>Ready to Partner With Us?</h3>
+                        <p>Contact our partnership team to explore collaboration opportunities</p>
+                        <a href="contact-community.html" class="btn btn-accent">Get in Touch</a>
+                    </div>
+                </div>
+                
+                <!-- FAQ Section -->
+                <div class="faq-section">
+                    <div class="section-title">
+                        <h2>Frequently Asked Questions</h2>
+                        <p>Find answers to common questions about EduSpine partnerships</p>
+                    </div>
+                    
+                    <div class="faq-container">
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                What types of organizations does EduSpine partner with?
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>We partner with a wide range of organizations including K-12 schools, universities, corporate training departments, EdTech content creators, and technology integrators. Our partnerships are tailored to each organization's specific needs and goals.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                How does the partnership process work?
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Our partnership process begins with an initial consultation to understand your needs, followed by a customized proposal. Once agreed, we provide implementation support, training, and ongoing collaboration to ensure mutual success.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                What support does EduSpine provide to partners?
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>We provide comprehensive support including technical implementation, training resources, marketing materials, dedicated account management, and access to our developer resources for custom integrations.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                Are there revenue sharing opportunities?
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Yes, we offer various revenue sharing models depending on the partnership type. These can include referral commissions, revenue sharing on joint products, and licensing agreements.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>EduSpine</h3>
+                    <p>Revolutionizing education with intelligent learning pathways that adapt to each student's unique needs and goals.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="blog-partnership.html">Blog & Partnership</a></li>
+                        <li><a href="contact-community.html">Contact & Community</a></li>
+                        <li><a href="certificate-verification.html">Certificate Verification</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Our Programs</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">K-12 Learning</a></li>
+                        <li><a href="#">University Programs</a></li>
+                        <li><a href="#">Corporate Training</a></li>
+                        <li><a href="#">Professional Certificates</a></li>
+                        <li><a href="#">Teacher Resources</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-envelope"></i> info@eduspine.com</p>
+                        <p><i class="fas fa-phone"></i> +1 (555) 123-EDU</p>
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Innovation Drive, Tech City</p>
+                        <p><i class="fas fa-clock"></i> Mon-Fri: 9AM-6PM</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 EduSpine. All rights reserved. | <a href="#" style="color: #94A3B8;"></a> | <a href="#" style="color: #94A3B8;"></a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

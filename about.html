@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - EduSpine</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Logo Styles */
+        .logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            transition: all 0.4s ease;
+        }
+
+        /* Logo Image */
+        .logo-img {
+            height: 75px; /* 75px as requested */
+            width: auto;
+            transition: all 0.4s ease;
+        }
+
+        /* Scrolled state - smaller logo */
+        header.scrolled .logo-img {
+            height: 60px; /* Slightly smaller when scrolled */
+        }
+
+        /* Logo hover effects */
+        .logo:hover .logo-img {
+            transform: scale(1.05);
+        }
+
+        /* Remove the old graduation cap icon and text */
+        .logo i {
+            display: none;
+        }
+
+        /* Ensure no extra text appears */
+        .logo::after {
+            content: none;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <a href="index.html" class="logo">
+                <img src="images/eduspine_logo.png" alt="EduSpine - Revolutionizing Education" class="logo-img">
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="blog-partnership.html">Blog & Partnership</a></li>
+                <li><a href="contact-community.html">Contact & Community</a></li>
+                <li><a href="certificate-verification.html">Certificate Verification</a></li>
+            </ul>
+            
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <section class="about-page page-container">
+        <div class="container">
+            <div class="section-title">
+                <h2>About EduSpine</h2>
+                <p>Learn about our mission, vision, and the team behind our innovative educational platform</p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-section">
+                    <h3>What is EduSpine?</h3>
+                    <p>EduSpine is an innovative educational technology platform that creates personalized learning pathways for students. Our adaptive learning technology responds to each student's unique pace, learning style, and goals, creating a truly customized educational experience.</p>
+                </div>
+                
+                <div class="about-section">
+                    <h3>The Birth of EduSpine</h3>
+                    <p>The idea for EduSpine was born from the realization that traditional education follows a one-size-fits-all approach that fails to address individual learning needs. Our founder envisioned a system that could adapt to each learner, creating a personalized educational journey that maximizes potential and engagement.</p>
+                </div>
+                
+                <div class="about-section">
+                    <h3>Our Mission & Vision</h3>
+                    <div class="mission-vision">
+                        <div class="mv-card">
+                            <div class="mv-icon">
+                                <i class="fas fa-bullseye"></i>
+                            </div>
+                            <h4>Our Mission</h4>
+                            <p>To revolutionize education by providing adaptive, personalized learning experiences that empower every student to reach their full potential, regardless of their background or learning style.</p>
+                        </div>
+                        <div class="mv-card">
+                            <div class="mv-icon">
+                                <i class="fas fa-eye"></i>
+                            </div>
+                            <h4>Our Vision</h4>
+                            <p>A world where education adapts to the learner, not the other way around, creating equitable opportunities for all students and transforming how knowledge is acquired and applied.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Team Section -->
+            <div class="team-section">
+                <div class="section-title">
+                    <h2>Our Team</h2>
+                    <p>Meet the dedicated professionals driving innovation in education</p>
+                </div>
+                
+                <!-- Leadership Team -->
+                <div class="team-category">
+                    <h3 class="category-title">Leadership</h3>
+                    <div class="team-grid">
+                        <div class="team-member">
+                            <div class="member-img">
+                                <i class="fas fa-user-tie"></i>
+                            </div>
+                            <div class="member-info">
+                                <h3>Sauvik</h3>
+                                <div class="member-role">Founder & CEO</div>
+                                <p class="member-desc">Visionary leader with a passion for transforming education through technology.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Business Team -->
+                <div class="team-category">
+                    <h3 class="category-title">Business</h3>
+                    <div class="team-grid">
+                        <div class="team-member">
+                            <div class="member-img">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div class="member-info">
+                                <h3>Thipsiga</h3>
+                                <div class="member-role">Business Development</div>
+                                <p class="member-desc">Driving strategic partnerships and business growth initiatives.</p>
+                            </div>
+                        </div>
+                        <div class="team-member">
+                            <div class="member-img">
+                                <i class="fas fa-handshake"></i>
+                            </div>
+                            <div class="member-info">
+                                <h3>Pooja</h3>
+                                <div class="member-role">Business Operations</div>
+                                <p class="member-desc">Ensuring smooth business operations and client relationships.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Marketing & Management Team -->
+                <div class="team-category">
+                    <h3 class="category-title">Marketing & Management</h3>
+                    <div class="team-grid">
+                        <div class="team-member">
+                            <div class="member-img">
+                                <i class="fas fa-bullhorn"></i>
+                            </div>
+                            <div class="member-info">
+                                <h3>Biswajit</h3>
+                                <div class="member-role">Marketing Lead</div>
+                                <p class="member-desc">Developing and executing marketing strategies to reach our audience.</p>
+                            </div>
+                        </div>
+                        <div class="team-member">
+                            <div class="member-img">
+                                <i class="fas fa-tasks"></i>
+                            </div>
+                            <div class="member-info">
+                                <h3>Swatika</h3>
+                                <div class="member-role">Project Management</div>
+                                <p class="member-desc">Overseeing project timelines and ensuring successful delivery.</p>
+                            </div>
+                        </div>
+                        <div class="team-member">
+                            <div class="member-img">
+                                <i class="fas fa-users-cog"></i>
+                            </div>
+                            <div class="member-info">
+                                <h3>Sanjay</h3>
+                                <div class="member-role">Operations Management</div>
+                                <p class="member-desc">Managing day-to-day operations and team coordination.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Tech Team -->
+                <div class="team-category">
+                    <h3 class="category-title">Technology</h3>
+                    <div class="team-grid">
+                        <div class="team-member">
+                            <div class="member-img">
+                                <i class="fas fa-laptop-code"></i>
+                            </div>
+                            <div class="member-info">
+                                <h3>Prajwal</h3>
+                                <div class="member-role">Tech Lead</div>
+                                <p class="member-desc">Leading the development of our adaptive learning platform.</p>
+                            </div>
+                        </div>
+                        <div class="team-member">
+                            <div class="member-img">
+                                <i class="fas fa-database"></i>
+                            </div>
+                            <div class="member-info">
+                                <h3>Mukesh</h3>
+                                <div class="member-role">Backend Developer</div>
+                                <p class="member-desc">Building robust backend systems and database architecture.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Partnership & Outreach Team -->
+                <div class="team-category">
+                    <h3 class="category-title">Partnership & Outreach</h3>
+                    <div class="team-grid">
+                        <div class="team-member">
+                            <div class="member-img">
+                                <i class="fas fa-handshake"></i>
+                            </div>
+                            <div class="member-info">
+                                <h3>Shrigesh</h3>
+                                <div class="member-role">Partnership Manager</div>
+                                <p class="member-desc">Building strategic alliances with educational institutions.</p>
+                            </div>
+                        </div>
+                        <div class="team-member">
+                            <div class="member-img">
+                                <i class="fas fa-network-wired"></i>
+                            </div>
+                            <div class="member-info">
+                                <h3>Priyanka</h3>
+                                <div class="member-role">Outreach Coordinator</div>
+                                <p class="member-desc">Expanding our reach to new communities and stakeholders.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Content & Media Team -->
+                <div class="team-category">
+                    <h3 class="category-title">Content & Media</h3>
+                    <div class="team-grid">
+                        <div class="team-member">
+                            <div class="member-img">
+                                <i class="fas fa-pen-fancy"></i>
+                            </div>
+                            <div class="member-info">
+                                <h3>Rosvi</h3>
+                                <div class="member-role">Content Lead</div>
+                                <p class="member-desc">Creating engaging educational content and curriculum.</p>
+                            </div>
+                        </div>
+                        <div class="team-member">
+                            <div class="member-img">
+                                <i class="fas fa-photo-video"></i>
+                            </div>
+                            <div class="member-info">
+                                <h3>Subashree</h3>
+                                <div class="member-role">Media Specialist</div>
+                                <p class="member-desc">Developing multimedia content and visual learning materials.</p>
+                            </div>
+                        </div>
+                        <div class="team-member">
+                            <div class="member-img">
+                                <i class="fas fa-video"></i>
+                            </div>
+                            <div class="member-info">
+                                <h3>Avinash</h3>
+                                <div class="member-role">Video Producer</div>
+                                <p class="member-desc">Creating instructional videos and multimedia content.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>EduSpine</h3>
+                    <p>Revolutionizing education with intelligent learning pathways that adapt to each student's unique needs and goals.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="blog-partnership.html">Blog & Partnership</a></li>
+                        <li><a href="contact-community.html">Contact & Community</a></li>
+                        <li><a href="certificate-verification.html">Certificate Verification</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Our Programs</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">K-12 Learning</a></li>
+                        <li><a href="#">University Programs</a></li>
+                        <li><a href="#">Corporate Training</a></li>
+                        <li><a href="#">Professional Certificates</a></li>
+                        <li><a href="#">Teacher Resources</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-envelope"></i> info@eduspine.com</p>
+                        <p><i class="fas fa-phone"></i> +1 (555) 123-EDU</p>
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Innovation Drive, Tech City</p>
+                        <p><i class="fas fa-clock"></i> Mon-Fri: 9AM-6PM</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 EduSpine. All rights reserved. | <a href="#" style="color: #94A3B8;"></a> | <a href="#" style="color: #94A3B8;"></a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
